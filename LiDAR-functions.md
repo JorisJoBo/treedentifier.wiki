@@ -8,7 +8,7 @@ This page describes the functionality of the LAStools that might be used on LiDA
 **DSM** (Digital Surface Model) = non-ground points 
 
 
-## Usefull tools
+## Useful tools
 
 **usage** [name of function] -i filename.las -o new_filename.las
 
