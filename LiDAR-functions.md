@@ -1,6 +1,6 @@
 # LAStools
 
-this page describes the functionality of the LAStools that might be used on LiDAR data.
+This page describes the functionality of the LAStools that might be used on LiDAR data.
 
 **DEM** (Digital Elevation Model) = DSM and DTM
 
