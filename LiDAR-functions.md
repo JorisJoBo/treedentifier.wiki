@@ -12,6 +12,12 @@ This page describes the functionality of the LAStools that might be used on LiDA
 
 **usage** [name of function] -i filename.las -o new_filename.las
 
+**lasmerge**
+
+Merges two or more .las/.laz files together into one
+
+lasmerge -i in1.las -i in2.las -o new_filename.las
+
 **lastile**
 
 Tiles a potentially large amount of LAS points from one or many files into square, non-overlapping tiles of specified size.
