@@ -2,7 +2,7 @@
 
 This page describes the functionality of the LAStools that might be used on LiDAR data.
 
-**DEM** (Digital Elevation Model) = DSM and DTM
+**DEM** (Digital Elevation Model) = **DSM** and **DTM**
 
 **DTM** (Digital Terrain Model = ground points
 **DSM** (Digital Surface Model) = non-ground points 
@@ -25,7 +25,11 @@ Tiles a potentially large amount of LAS points from one or many files into squar
 **lasground_new**
 
 Classifies LiDar datapoints into ground (class = 2) and non-ground (e.g. buildings/vegetation) (class = 1).
-usage: 
+usage
+
+**lasnoise**
+
+Detects noise and marks it as class = 7
 
 **lasheight**
 
