@@ -1,3 +1,4 @@
+PLEASE NOTE: this page is outdated and will not be updated anymore
 # LAStools
 
 This page describes the functionality of the LAStools that might be used on LiDAR data.
